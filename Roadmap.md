@@ -16,6 +16,16 @@ end
 
 I6("Разобрать по пунктам"):::open
 
+I1 --> I4
+I2 --> I1
+I3 --> I1
+I5 --> I1
+
+linkStyle 0 stroke:#000000,stroke-width:1px
+linkStyle 1 stroke:#000000,stroke-width:1px
+linkStyle 2 stroke:#000000,stroke-width:1px
+linkStyle 3 stroke:#000000,stroke-width:1px
+
 
 %% Clickable links
 click M1 href "https://github.com/inat-get/yard-is-sequel/milestone/1"
